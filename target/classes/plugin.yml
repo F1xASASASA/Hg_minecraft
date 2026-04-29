@@ -1,0 +1,19 @@
+name: HungerGames
+version: '1.0.0'
+main: net.cubo.hg.HgPlugin
+api-version: '1.21'
+description: Hunger Games minigame
+authors: [cubo]
+
+commands:
+  hg:
+    description: HungerGames commands
+    usage: /hg <help|start|stop|join|...>
+
+permissions:
+  hg.admin:
+    description: Admin commands
+    default: op
+  hg.play:
+    description: Можно зайти в команду через /hg join
+    default: true
